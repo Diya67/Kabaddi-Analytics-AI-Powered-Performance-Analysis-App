@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "706031153940",
+    "project_id": "kabaddianalytics-ade94",
+    "storage_bucket": "kabaddianalytics-ade94.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:706031153940:android:40625f0d8ce74d65458801",
+        "android_client_info": {
+          "package_name": "com.example.kabaddianalytics"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVd5JUdK1fnmDA9zadUM2QwfgfmQR-jIc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
